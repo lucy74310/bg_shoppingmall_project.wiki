@@ -1,2 +1,2 @@
-#### [Database ERD](Database ERD)
-#### [Sequence Diagram](Sequence Diagram)
+[Database ERD](Database ERD)
+[Sequence Diagram](Sequence Diagram)
