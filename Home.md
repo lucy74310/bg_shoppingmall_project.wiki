@@ -1,2 +1,2 @@
 1. [Database ERD](1.DatabaseERD)
-[Sequence Diagram](Sequence Diagram)
+2. [Sequence Diagram](SequenceDiagram)
